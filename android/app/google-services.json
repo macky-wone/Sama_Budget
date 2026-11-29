@@ -1,0 +1,39 @@
+{
+  "project_info": {
+    "project_number": "1022229419945",
+    "project_id": "dakarconnected",
+    "storage_bucket": "dakarconnected.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1022229419945:android:a9f05340f0edd2361616b8",
+        "android_client_info": {
+          "package_name": "com.example.sama_budget"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1022229419945-e4l7inpigt82fe81p8332jlp1gem8eb3.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDNTZRL0QJyZIt6M3s73PIC8pP_Py8Ly6I"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1022229419945-e4l7inpigt82fe81p8332jlp1gem8eb3.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
